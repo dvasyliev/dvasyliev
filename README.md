@@ -11,7 +11,8 @@
 
 👨‍💻 I am a **Senior Frontend & Design Engineer** with **11+ years** of experience, working with React, Next.js, TypeScript, Design Systems, AI-Assisted Development, and I help product teams ship faster. For the last 4 years I have led the frontend at Doccle, a digital document platform used by **3.7M people**. Before that, I was Technical Frontend Lead at DasLab, a health-tech platform behind **600K+** test results.
 
-What I can bring to the team:  
+### What I can bring to the team
+
 🚀 **Product development:** I can build a product from scratch, scale an existing one or migrate it from a legacy stack to a modern one without stopping releases.  
 🏗️ **Architecture:** I can own the frontend architecture and build a reusable design system with shared components.  
 🎯 **Product thinking:** I can shape the scope with product owners, propose simpler solutions and decide what ships first.  
