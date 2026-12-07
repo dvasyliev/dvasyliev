@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="Dmytro Vasyliev — Senior Frontend & Design Engineer" width="100%"/>
+  <img src="./banner.svg?v=b168aedc" alt="Dmytro Vasyliev — Senior Frontend & Design Engineer" width="100%"/>
 </p>
 
 <a href="https://www.dvasyliev.com"><img src="https://img.shields.io/badge/website-dvasyliev.com-0d1117?style=flat" alt="Website"/></a>
